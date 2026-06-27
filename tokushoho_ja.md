@@ -3,6 +3,8 @@
 
 # 特定商取引法に基づく表記
 
+[English version](legal_notice_en.html)
+
 | 項目 | 内容 |
 |---|---|
 | 販売事業者 | 岩見 楓馬 |

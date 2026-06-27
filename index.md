@@ -8,3 +8,5 @@
 - [特定商取引法に基づく表記](tokushoho_ja.html)
 
 お問い合わせ：kaion.support@gmail.com
+
+[English](index_en.html)

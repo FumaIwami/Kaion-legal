@@ -5,6 +5,8 @@
 
 最終更新日：2026年6月8日
 
+[English version](terms_of_service_en.html)
+
 本規約は、運営者（以下「当方」）が提供する 会社経営オンライン-資産王への道-（以下「本アプリ」）の利用条件を定めるものです。運営者に関する情報は、別途定める「特定商取引法に基づく表記」（ https://fumaiwami.github.io/Kaion-legal/tokushoho_ja.html ）をご確認ください。
 
 ## 1. 適用
