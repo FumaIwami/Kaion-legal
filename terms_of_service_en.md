@@ -20,6 +20,7 @@ These Terms apply to all use of the App between you and us. By using the App, yo
 - The App offers in-app purchases (consumable and non-consumable) and subscriptions.
 - In-game currency, items, and gacha (loot box) prizes can be used only within the App and **cannot be exchanged for real-world currency or property**.
 - Refunds after purchase are handled in accordance with Apple's refund policy.
+- Gold Gems purchased with payment are valid for **180 days** from the date of purchase and can be used only within that period. Any unused balance expires thereafter. Gold Gems granted for free do not expire. When you spend Gold Gems, paid Gems closest to their expiration date are consumed first.
 
 ## 4. Subscription (Auto-Renewing)
 - The price is **¥650 per month (tax included)**. In regions outside Japan, the equivalent price shown on your local App Store applies.
