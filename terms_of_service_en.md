@@ -3,7 +3,7 @@
 
 # Terms of Service
 
-Last updated: June 8, 2026
+Last updated: July 1, 2026
 
 [日本語版 / Japanese](terms_of_service_ja.html)
 
@@ -40,6 +40,7 @@ The App includes content that users enter or post, such as chat, direct messages
 - You must not send or display User Content that is violent, discriminatory, or obscene; that defames, harasses, or threatens other users; or that constitutes spam, impersonation, or anything else that violates laws or public order and morals.
 - The App provides an automatic profanity filter (masking), a **report** function for inappropriate users and posts, and a **block** function for users who bother you. You can use these features at any time.
 - For inappropriate User Content that is reported, we will review it and, as a rule, **take action within 24 hours**, such as removing the content and suspending the user who posted it.
+- To ensure user safety and verify compliance with applicable laws and these Terms, we apply **automated processing** (such as automatic profanity filtering) to the content of messages sent and received, and we may **review and retain a specific message only when it is reported** by a user. We do this solely to the extent necessary and appropriate; with due regard for the secrecy of communications, we do not comprehensively read message content without a legitimate reason such as a report.
 - Accounts that violate these Terms may be suspended or deleted without notice.
 - Users are responsible for the content they post.
 

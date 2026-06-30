@@ -3,7 +3,7 @@
 
 # Privacy Policy
 
-Last updated: June 8, 2026
+Last updated: July 1, 2026
 
 [日本語版 / Japanese](privacy_policy_ja.html)
 
@@ -14,7 +14,7 @@ The App may collect the following information.
 - Account information (in-game account name, character information, progress and holdings)
 - Purchase information (transaction details of in-app purchases and subscriptions)
 - Device information (OS version, device model, language setting, device identifier)
-- Advertising identifiers (such as IDFA) and information related to ad delivery
+- Identifiers and network information used for ad delivery (including ad impression and interaction data; not used to track you)
 - Usage and logs (operation logs, error information, connection information)
 
 ## 2. How We Use Information
@@ -29,22 +29,33 @@ We use the following services, and information is processed in accordance with e
 - **Apple** (App Store / payment for in-app purchases and subscriptions): https://www.apple.com/legal/privacy/
 - **Google AdMob** (ad delivery): https://policies.google.com/privacy
 
-Advertising providers may use advertising identifiers to optimize and measure the effectiveness of ads.
+Advertising providers may collect advertising-related identifiers to deliver non-personalized ads, measure impressions, and detect invalid traffic / prevent fraud.
 
 ## 4. Advertising
-The App displays ads (such as rewarded ads) through Google AdMob. Advertising providers may use identifiers for personalized ads. On iOS, you can allow or deny app tracking at any time from your device settings ("Settings" > "Privacy & Security" > "Tracking").
+The App displays rewarded ads through Google AdMob. Ads are served in a **non-personalized** configuration, and identifiers are not used to track you across other apps or services. Accordingly, the App does not request tracking permission via ATT (App Tracking Transparency). AdMob may collect limited information (advertising-related identifiers, IP address, etc.) to deliver ads, measure impressions, and detect invalid traffic.
 
-## 5. Storage and Security
+## 5. Disclosure of External Transmission (Japan Telecommunications Business Act)
+In accordance with Japan's Telecommunications Business Act, we disclose the information transmitted from your device to external companies.
+
+| Recipient company | Information transmitted | Purpose |
+|---|---|---|
+| Google LLC (Google AdMob) | Identifiers used for ad delivery (e.g., device advertising-related identifiers), ad impression and interaction data, network information such as IP address, and coarse usage data | To serve and display in-app rewarded ads, measure impressions and interactions, and detect invalid traffic / prevent fraud. Ads are non-personalized and are not used to track you. |
+
+How Google uses this data: https://policies.google.com/privacy / https://policies.google.com/technologies/partner-sites
+
+The App does not integrate any other third-party SDKs that transmit information for advertising or analytics purposes (transmission to our own game server is communication necessary to provide the App).
+
+## 6. Storage and Security
 We handle collected information with reasonable safeguards to prevent leakage, loss, or alteration.
 
-## 6. Age
+## 7. Age
 Because the App includes casino-style content, it is intended for users aged 18 and over. It is not intended for anyone under 18.
 
-## 7. Your Rights
+## 8. Your Rights
 You may request disclosure, correction, or deletion of your personal information. Please contact us at the address below.
 
-## 8. Changes to This Policy
+## 9. Changes to This Policy
 We may change this policy as needed. We will announce important changes in the App or by similar means.
 
-## 9. Contact
+## 10. Contact
 Contact: kaion.support@gmail.com
