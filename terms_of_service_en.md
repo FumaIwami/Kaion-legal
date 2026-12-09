@@ -3,7 +3,7 @@
 
 # Terms of Service
 
-Last updated: July 1, 2026
+Last updated: December 10, 2026
 
 [日本語版 / Japanese](terms_of_service_ja.html)
 
@@ -30,7 +30,7 @@ These Terms apply to all use of the App between you and us. By using the App, yo
 - Subscription benefits (such as receiving rewards without watching ads, and extra character slots) are valid only during the subscription period. After it ends, the benefits stop, and characters created with extra slots may become unavailable until you resubscribe.
 
 ## 5. Prohibited Conduct
-- Fraudulent payments or item acquisition, cheating, and analyzing or modifying the App.
+- Payments or item acquisition by fraudulent means (including using external tools, macros, or the like to advance the game without your own operation), cheating, and analyzing or modifying the App.
 - Real-money trading (RMT) of in-game assets.
 - Acts that violate laws or public order and morals, or that disturb other users.
 
